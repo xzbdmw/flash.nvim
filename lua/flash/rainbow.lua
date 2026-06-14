@@ -57,7 +57,7 @@ function M.get_color(idx, shade)
       M.hl[hl] = true
       local bg_shade = shade == 500 and 950 or shade < 500 and 900 or 50
       local fg = vim.tbl_get(M.colors, color, bg_shade)
-      vim.api.nvim_set_hl(0, hl, { bg = "#" .. bg, fg = "#" .. fg, bold = true })
+      vim.api.nvim_set_hl(0, hl, { bg = "#" .. bg, fg = "#" .. fg, italic = true })
     end
     return hl
   end
@@ -85,7 +85,7 @@ M.rainbow = {
   -- "purple",
   "fuchsia",
   -- "pink",
-  "rose",
+  -- "rose",
 }
 
 M.colors = {
